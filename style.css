@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #ffdee9 0%, #b5fffc 100%);
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px 30px;
+    border-radius: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(10px);
+    border: 2px solid #ffffff;
+    text-align: center;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: #f06292;
+    color: white;
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    box-shadow: 0 10px 20px rgba(240, 98, 146, 0.3);
+}
+
+h2 { color: #ad1457; margin-bottom: 5px; }
+p { color: #880e4f; font-size: 14px; margin-bottom: 30px; opacity: 0.6; }
+
+.input-field {
+    background: #ffffff;
+    padding: 12px 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border: 1px solid #fce4ec;
+    transition: 0.3s;
+}
+
+.input-field:focus-within {
+    border-color: #f06292;
+    box-shadow: 0 0 10px rgba(240, 98, 146, 0.1);
+}
+
+.input-field i { color: #f06292; margin-right: 15px; }
+.input-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background: transparent;
+    color: #4a148c;
+    font-weight: 600;
+}
+
+#togglePass { cursor: pointer; margin-right: 0; margin-left: 10px; }
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #ad1457;
+    margin-bottom: 30px;
+    padding: 0 5px;
+}
+
+.options a { text-decoration: none; color: #f06292; font-weight: 700; }
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #f06292;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(240, 98, 146, 0.2);
+}
+
+.login-btn:hover { background: #ec407a; transform: translateY(-3px); }
+
+.footer { margin-top: 25px; font-size: 14px; color: #880e4f; }
+.footer a { color: #f06292; text-decoration: none; font-weight: 700; }
+
+@media (max-width: 480px) {
+    .login-card { padding: 30px 20px; }
+}
